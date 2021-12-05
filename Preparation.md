@@ -17,6 +17,14 @@ World languages:
 Language learning trends:
 - Duolingo: https://blog.duolingo.com/global-language-report-2020/
 
+Published books
+- https://ourworldindata.org/books
+
+Most spoken languages of the world:
+- https://statisticsanddata.org/the-most-spoken-languages-in-the-world-1900-2020-2/
+- https://www.youtube.com/watch?v=kHibFrb5Q0o&ab_channel=Statisticsanddata
+- Probably contact them for the data?
+
 # Questions
 
 - How does migration influence the use of languages?
