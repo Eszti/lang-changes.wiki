@@ -18,4 +18,4 @@
 Most commonly used languages on the internet: https://www.visualcapitalist.com/the-most-used-languages-on-the-internet/  
 [4] ??  
 [5] https://www.infoplease.com/world/countries/languages-spoken-in-each-country-of-the-world  
-[A real challenge for data prep! Contains table with columns "Country" and "Recognized Languages"; the latter is basically "arbitrary" text, but can probably be described with a regexp.
+[A real challenge for data prep! Contains table with columns "Country" and "Recognized Languages"; the latter is basically "arbitrary" text, but can probably be described with a regexp.]
