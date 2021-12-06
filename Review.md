@@ -12,10 +12,9 @@
     - official language or minority? [5] - Alex
 - How did the internet change language usage?
 
-[1] https://www.kaggle.com/the-guardian/extinct-languages
-[2] ??
-[3] ??
-Internet users per country: https://ourworldindata.org/how-many-internet-users-does-each-country-have
-Most commonly used languages on the internet: https://www.visualcapitalist.com/the-most-used-languages-on-the-internet/
-[4] ??
-[5] ??
+[1] https://www.kaggle.com/the-guardian/extinct-languages  
+[2] ??  
+[3] ?? Internet users per country: https://ourworldindata.org/how-many-internet-users-does-each-country-have
+Most commonly used languages on the internet: https://www.visualcapitalist.com/the-most-used-languages-on-the-internet/  
+[4] ??  
+[5] ??  
