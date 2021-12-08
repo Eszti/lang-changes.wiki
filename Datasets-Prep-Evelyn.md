@@ -12,6 +12,7 @@ Special Eurobarometer 386: Europeans and their Languages
 - Survey conducted in ??? but age (or at least age brackets) are given
 - Extensive data including first, second, third... languages
 - https://data.europa.eu/data/datasets/s1049_77_1_ebs386?locale=en
+- https://dbk.gesis.org/dbksearch/SDesc2.asp?ll=10&notabs=1&af=&nf=&search=&search2=&db=E&no=5597
 
 Possibly additional data:
 - https://data.europa.eu/data/datasets/s202_54_2_ebs147?locale=en
