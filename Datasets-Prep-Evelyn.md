@@ -1,3 +1,4 @@
+# General
 Many of the more meaningful visualizations (e.g. https://statisticsanddata.org/the-most-spoken-languages-in-the-world-1900-2020-2/) take their data from https://www.ethnologue.com/ which is not freely accessible. 
 
 Thoughts:
