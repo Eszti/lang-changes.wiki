@@ -22,3 +22,16 @@ Possibly additional data:
 Eurobarometers by topic
 - approx. 20 surveys related to language
 - https://www.gesis.org/en/eurobarometer-data-service/search-data-access/topics
+
+# Concrete usable datasets
+* Eurobarometer 34.0 (Oct-Nov 1990) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-340-za-1960-oct-nov-1990
+* Eurobarometer 44.0 (Oct-Nov 1995) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-440-za-2689-oct-nov-1995
+* Eurobarometer 52.0 (Oct-Nov 1999) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-520-za-3204-oct-nov-1999
+* Eurobarometer 54LAN  (Dec 2000) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-54lan-za-3389-dec-2000
+* Eurobarometer 55.1  (April-May 2001) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-551-za-3507-apr-may-2001
+* Candidate Countries EB 2001.1 (October 2001) - 
+* Candidate Countries EB 2002.2 (Sep-Oct 2002) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/candidate-countries-eb/study-profiles/cc-eb-20022
+* Candidate Countries EB 2003.1YouthOVR (March-May 2003) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/candidate-countries-eb/study-profiles/cc-eb-20031youth
+* Eurobarometer 63.4 (May-Jun 2005) - https://search.gesis.org/research_data/ZA4411
+* Eurobarometer 64.3 (Nov- Dec 2005) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-643-za-4415-nov-dec-2005
+* Eurobarometer 77.1 (2012) - https://dbk.gesis.org/dbksearch/SDesc2.asp?ll=10&notabs=1&af=&nf=&search=&search2=&db=E&no=5597
