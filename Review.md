@@ -21,7 +21,7 @@ Most commonly used languages on the internet: https://www.visualcapitalist.com/t
 [A real challenge for data prep! Contains table with columns "Country" and "Recognized Languages"; the latter is basically "arbitrary" text, but can probably be described with a regexp. -- Prepared CSV file (29 KB) --ready for upload]
 https://www.europarl.europa.eu/EPRS/EPRS-Briefing-589794-Regional-minority-languages-EU-FINAL.pdf
 
-Historic data:
+Historical data:
 - literacy: https://ourworldindata.org/literacy: until 2015
 - internet usage: https://ourworldindata.org/how-many-internet-users-does-each-country-have
 - extinct languages: https://en.wikipedia.org/wiki/List_of_languages_by_time_of_extinction
