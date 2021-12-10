@@ -28,13 +28,6 @@
   - output: index: lang, cols=[wiki size, nlp tools yes/no]
   - output: lang name to lang code
 
-# Milestone
-
-- 21.12: first versions of dataframes with basic analysis
-- 22.12: meeting: findings of dataframes, next steps
-- 14.01: ready models
-- 20.01: final version & submission
-
 # Resources
 
 [1] https://www.datacamp.com/community/tutorials/tutorial-jupyter-notebook
