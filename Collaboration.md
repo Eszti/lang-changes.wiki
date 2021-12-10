@@ -7,13 +7,6 @@
 - Content added to deliverable notebook should always happen via PR.
 - Use Markdown for text files.
 
-# Questions
-
-- How does the digital presence vary in different European languages? 
-- Is there a correlation between the presence of digital tools and the level of endangerment of a language?
-- Can the level of endangerment be predicted based only upon digital presence?
-- How do the trends of internet usage and number of L2 speakers change over time? Do these factors correlate with the level of endangerment of a language?
-
 # Division of tasks
 
 - Alexander:
