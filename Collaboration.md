@@ -10,9 +10,18 @@
 # Division of tasks
 
 - Alexander:
+  - official & minority languages
 - Anton:
-- Evelyn:
+  - internet usage pro language
+  - 1990-2017
+- Evelyn: 
+  - prepare data for native tongues & foreign languages
+  - 1987-2012
 - Eszter:
+  - endangered languages, 2010 
+  - number of wikipedia pages
+  - NLP tools exist: spellchecker, Google Translate, parser...
+  - output: index: lang, cols=[wiki size, nlp tools yes/no]
 
 # Resources
 
