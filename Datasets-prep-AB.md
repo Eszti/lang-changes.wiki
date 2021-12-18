@@ -64,7 +64,7 @@ TSV
 
 mapping country -> languages
 
-__https://www.european-language-grid.eu/__
+### https://www.european-language-grid.eu/
 
 -> https://www.european-language-grid.eu/about/publications/
 
@@ -77,5 +77,17 @@ __https://www.european-language-grid.eu/__
 - Internet use by individuals (tin00028), Individuals using the internet for consulting wiki (tin00128) 		
 - Digital skills / Individuals who have basic or above basic overall digital skills by sex (tepsr_sp410) 	
 
+### Migration
+https://ec.europa.eu/eurostat/web/migration-asylum/international-migration-citizenship:
+ Overview of all datasets on international migration and citizenship datasets available in the database
+
+_https://ec.europa.eu/eurostat/data/database_
+
+- tps00176.tsv immigration
+- tps00176.tsv emigration
+- tps00001.tsv population per country
+- tps00002.tsv population per country -- projection
+- tps00157.tsv population w/o citizenship
+- tps00024.tsv acquisition of citizenship
 
 
