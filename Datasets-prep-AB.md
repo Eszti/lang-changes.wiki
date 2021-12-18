@@ -60,4 +60,22 @@ nice vis of  languages spoken today (including sources -- to be traced back)
 
 https://www.infoplease.com/world/countries/languages-spoken-in-each-country-of-the-world
 
+TSV
+
 mapping country -> languages
+
+__https://www.european-language-grid.eu/__
+->
+https://www.european-language-grid.eu/about/publications/
+
+https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Digital_economy_and_society
+->
+https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Digital_economy_and_society_statistics_-_households_and_individuals
+->
+https://ec.europa.eu/eurostat/web/digital-economy-and-society/data/main-tables
+
+- Internet use by individuals (tin00028), Individuals using the internet for consulting wiki (tin00128) 		
+- Digital skills / Individuals who have basic or above basic overall digital skills by sex (tepsr_sp410) 	
+
+
+
