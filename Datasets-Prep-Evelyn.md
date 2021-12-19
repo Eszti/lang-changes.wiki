@@ -26,7 +26,7 @@ Eurobarometers by topic
 # Usable datasets
 ## Language data - first, second... language
 * Eurobarometer 28.1 (Oct-Nov 1987) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-281-za-2041-oct-nov-1987 -- slightly different format
-* Eurobarometer 28 (Oct-Nov 1987) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-28-za-1713-oct-nov-1987 -- slightly different format
+* x Eurobarometer 28 (Oct-Nov 1987) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-28-za-1713-oct-nov-1987 -- slightly different format
 * Eurobarometer 50.0 (Oct-Nov 1998) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-500-za-3085-oct-nov-1998
 * x Eurobarometer 34.0 (Oct-Nov 1990) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-340-za-1960-oct-nov-1990
 * Eurobarometer 41.0 (Mar-May 1994) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-410-za-2490-mar-may-1994
@@ -40,7 +40,7 @@ Eurobarometers by topic
 * Candidate Countries EB 2003.1YouthOVR (March-May 2003) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/candidate-countries-eb/study-profiles/cc-eb-20031youth
 * x Eurobarometer 63.4 (May-Jun 2005) - https://search.gesis.org/research_data/ZA4411
 * x Eurobarometer 64.3 (Nov- Dec 2005) - https://www.gesis.org/en/eurobarometer-data-service/survey-series/standard-special-eb/study-overview/eurobarometer-643-za-4415-nov-dec-2005
-* Eurobarometer 77.1 (2012) - https://dbk.gesis.org/dbksearch/SDesc2.asp?ll=10&notabs=1&af=&nf=&search=&search2=&db=E&no=5597 -- way more extensive than the other surveys
+* x Eurobarometer 77.1 (2012) - https://dbk.gesis.org/dbksearch/SDesc2.asp?ll=10&notabs=1&af=&nf=&search=&search2=&db=E&no=5597 -- way more extensive than the other surveys
 
 ## Population data 
 * from 1960: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_and_population_change_statistics
