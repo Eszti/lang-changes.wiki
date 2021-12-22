@@ -3,7 +3,7 @@ Here we collect the decisions we made, as well as all the drawbacks and shortage
 ## Level of Endangerment
 
 - UNESCO: http://www.unesco.org/languages-atlas/index.php?hl=en&page=atlasmap
-  - Made in 2010, there's no really un update since then.
+  - Made in 2010, there's not really an update since then.
 
 ## Level of Digitalization
 
