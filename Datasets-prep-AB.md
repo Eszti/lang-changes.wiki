@@ -84,7 +84,7 @@ https://ec.europa.eu/eurostat/web/migration-asylum/international-migration-citiz
 _https://ec.europa.eu/eurostat/data/database_
 
 - tps00176.tsv immigration
-- tps00176.tsv emigration
+- tps00177.tsv emigration
 - tps00001.tsv population per country
 - tps00002.tsv population per country -- projection
 - tps00157.tsv population w/o citizenship
